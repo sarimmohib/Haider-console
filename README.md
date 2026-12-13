@@ -1,6 +1,6 @@
 # HAIDER CONSOLE
 
-A retro game-console website with **100 distinct, playable games**. Every cartridge has its own look, rules and difficulty curve, with **infinite escalating levels** (8+ guaranteed). Built with plain HTML, CSS and JavaScript — no build step, no dependencies, no external requests.
+A retro game-console site packed with **100 distinct, playable games**. Each cartridge has its own look, rules, and difficulty curve, with **infinite escalating levels** (8+ guaranteed). It's built from plain HTML, CSS, and JavaScript — no build step, no dependencies, no external requests.
 
 Live site: https://sarimmohib.github.io/Haider-console/ · Repository: https://github.com/sarimmohib/Haider-console
 
